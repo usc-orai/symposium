@@ -116,6 +116,25 @@
     .hero-grid{grid-template-columns:1fr}
     .gears{max-width:420px}
   }
+
+  .poster-list{list-style:none; margin:28px 0 0; padding:0; display:grid; gap:16px}
+  .poster{background:var(--white); border:1px solid var(--line); border-radius:10px; padding:18px 22px}
+  .poster .num{display:inline-block; min-width:2.2em; font-weight:600; color:var(--cardinal-dk); background:var(--gold-soft); border-radius:4px; text-align:center; font-size:.85rem; padding:1px 6px; margin-right:8px}
+  .poster h3{display:inline; font-size:1.12rem; margin:0}
+  .poster .who{margin:8px 0 2px; font-weight:600}
+  .poster .who span{font-weight:400; color:var(--muted)}
+  .poster .auth{color:var(--muted); font-size:.92rem}
+  .poster .tag{display:inline-block; margin-left:8px; font-size:.75rem; font-weight:600; color:#fff; background:var(--cardinal); border-radius:3px; padding:1px 7px; vertical-align:2px}
+  details{margin-top:8px} details summary{cursor:pointer; color:var(--cardinal); font-weight:500; font-size:.92rem}
+  details p{font-size:.95rem; margin:8px 0}
+  .talks{display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:28px}
+  .talk{display:flex; gap:20px; align-items:flex-start}
+  .talk .avatar{width:96px; height:96px; flex:0 0 96px; font-size:1.6rem; margin:0}
+  .talk .when{font-size:.8rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted)}
+  .talk h3{margin:4px 0 6px; font-size:1.1rem; line-height:1.3}
+  .talk .who{font-weight:600} .talk .who span{font-weight:400; color:var(--muted); display:block; font-size:.9rem}
+  .sess-links{display:flex; flex-wrap:wrap; gap:12px; margin-top:20px}
+  @media (max-width:820px){ .talks{grid-template-columns:1fr} }
 </style>
 </head>
 <body>
@@ -128,6 +147,7 @@
       <li><a href="#posters">Posters</a></li>
       <li><a href="#register">Register</a></li>
       <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#talks">Talks</a></li>
       <li><a href="#panel">Panel</a></li>
       <li><a href="#venue">Venue</a></li>
       <li><a href="#orai">ORAI</a></li>
@@ -201,7 +221,7 @@
         <li><b>Size:</b> 24″ × 36″, portrait (vertical), to fit our foam boards.</li>
         <li><b>Printing:</b> presenters print and bring their own posters.</li>
         <li><b>Prizes:</b> cash prizes for the best poster and a runner-up, awarded during the 1:00 pm session.</li>
-        <li><b>Sessions:</b> each poster is presented in one of the two sessions. We'll tell you which one.</li>
+        <li><b>Sessions:</b> see the posters in <a href="posters-1.html">session 1</a> (10:40 am) and <a href="posters-2.html">session 2</a> (11:40 am).</li>
       </ul>
     </div>
   </div>
@@ -237,15 +257,60 @@
     <p class="kicker">Thursday, December 3, 2026 · Ginsburg Hall, GCS 107 (Boardroom) · Times are subject to small changes.</p>
     <table class="sched">
       <tr><td class="t">9:45 – 10:00</td><td class="e">Opening remarks</td></tr>
-      <tr class="hl"><td class="t">10:00 – 10:40</td><td class="e">Student research talks I</td></tr>
-      <tr class="hl"><td class="t">10:40 – 11:20</td><td class="e">Poster session 1</td></tr>
+      <tr class="hl"><td class="t">10:00 – 10:40</td><td class="e">Student research talks I<small><a href="#talks">Brooke Feinberg · Jad Soucar</a></small></td></tr>
+      <tr class="hl"><td class="t">10:40 – 11:20</td><td class="e">Poster session 1<small><a href="posters-1.html">See the posters →</a></small></td></tr>
       <tr class="brk"><td class="t">11:20 – 11:40</td><td class="e">Snack break</td></tr>
-      <tr class="hl"><td class="t">11:40 – 12:20</td><td class="e">Poster session 2</td></tr>
-      <tr class="hl"><td class="t">12:20 – 1:00</td><td class="e">Student research talks II</td></tr>
+      <tr class="hl"><td class="t">11:40 – 12:20</td><td class="e">Poster session 2<small><a href="posters-2.html">See the posters →</a></small></td></tr>
+      <tr class="hl"><td class="t">12:20 – 1:00</td><td class="e">Student research talks II<small><a href="#talks">Kaiwen Li · Mohammadsaeed Haghi</a></small></td></tr>
       <tr><td class="t">1:00 – 1:15</td><td class="e">Poster awards &amp; discussion</td></tr>
       <tr class="brk"><td class="t">1:15 – 2:00</td><td class="e">Lunch</td></tr>
       <tr class="hl"><td class="t">2:00 – 3:20</td><td class="e">Panel discussion</td></tr>
     </table>
+  </div>
+</section>
+
+<section id="talks">
+  <div class="wrap">
+    <h2>Student research talks</h2>
+    <p class="kicker">Four students present their research in two talk sessions of two 20-minute talks each.</p>
+    <div class="talks">
+      <div class="talk">
+        <div class="avatar" aria-hidden="true">BF</div>
+        <div>
+          <div class="when">Talks I · 10:00 am</div>
+          <h3>Knowledge Distillation for Faster MILP Solving in ML-Guided Large Neighborhood Search</h3>
+          <div class="who">Brooke Feinberg<span>2nd-year PhD, Computer Science, USC</span></div>
+          <details><summary>Abstract</summary><p>Mixed Integer Linear Programs (MILPs) provide a powerful framework for modeling real-world combinatorial optimization problems. Recent advances in machine learning (ML)-guided MILP solving have demonstrated the effectiveness of Graph Attention Networks (GATs) at exploiting structural information in the variable–constraint bipartite graph to learn improved decision policies for the heuristics incorporated into algorithmic frameworks for MILP. However, the computational efficiency of these approaches is limited by two key bottlenecks: the expensive preprocessing required to compute LP relaxation-dependent features and the repeated inference of high-capacity neural networks throughout the optimization process. To address these challenges, we propose a knowledge distillation approach that accelerates ML-guided Large Neighborhood Search (LNS) along two complementary directions: reducing feature computation costs and minimizing inference latency. Specifically, we transfer learned decision policies from expressive GAT teachers trained with LP-dependent features to lightweight student models that rely exclusively on computationally inexpensive features, eliminating the need to solve the LP relaxation at inference time. We evaluate our approach on two NP-hard combinatorial optimization benchmarks, demonstrating substantial reductions in preprocessing and inference costs while improving solution quality and end-to-end optimization performance.</p><p class="auth" style="color:var(--muted)">Joint work: Brooke Feinberg (USC), Bistra Dilkina (USC)</p></details>
+        </div>
+      </div>
+      <div class="talk">
+        <div class="avatar" aria-hidden="true">JS</div>
+        <div>
+          <div class="when">Talks I · 10:20 am</div>
+          <h3>When is Simple Good Enough? Feasible-Set Relaxations for Data-Driven Optimization</h3>
+          <div class="who">Jad Soucar<span>3rd-year PhD, Industrial &amp; Systems Engineering, USC</span></div>
+          <details><summary>Abstract</summary><p>In many data-driven optimization problems, practitioners must contend with difficulties arising from non-convex feasible sets. In this work, we study the simple and broadly applicable solution scheme of minimizing the objective over the convex hull of its feasible set, then projecting the minimizer obtained back onto the original feasible set. This approach has been widely applied as a heuristic. However, we aim to answer the question: under what conditions does this procedure provably return high-quality solutions, and in what settings are those conditions reasonable? We introduce the population compatibility property and show that it is sufficient for an asymptotically vanishing optimality gap and is also necessary when data is sampled independently and identically. We establish convergence rates and finite-sample probabilistic guarantees and show that population compatibility holds in many settings under correct model specification and mild regularity conditions. To study the quality of the projected solution, we introduce a separation property under which the probability of failing to recover a population-optimal decision decreases exponentially, without requiring identically distributed samples. We then study a tighter relaxation based on the convex hulls of epigraphical sets which extends our analysis to settings with mild model misspecification. Finally, numerical experiments on synthetic and real-world data, spanning M-of-N rules, risk scores, and sparse PCA, validate the theoretical results and show that relaxation-and-projection methods can achieve performance comparable to that of specialized methods with shorter solver runtimes.</p><p class="auth" style="color:var(--muted)">Joint work: Jad Soucar (USC), Johannes Royset (USC), Andrés Gómez (USC)</p></details>
+        </div>
+      </div>
+      <div class="talk">
+        <div class="avatar" aria-hidden="true">KL</div>
+        <div>
+          <div class="when">Talks II · 12:20 pm</div>
+          <h3>Learning Decision-Focused Embeddings for Contextual Stochastic Optimization</h3>
+          <div class="who">Kaiwen Li<span>2nd-year PhD, Data Sciences and Operations, USC</span></div>
+          <details><summary>Abstract</summary><p>Local prescriptors for contextual stochastic optimization, such as kernel-weighted sample average approximation (SAA), k-NN, and Stochastic Optimization Forests (SOF), rely on context similarity to weight historical outcomes. Yet raw feature distances are blind to downstream costs, kernel SAA scales poorly at inference, and axis-aligned tree splits struggle with rotated or heteroscedastic decision surfaces. We learn low-dimensional, decision-focused context embeddings (Mahalanobis metrics and residual neural networks) by minimizing the leave-one-out decision loss of kernel-weighted SAA. Crucially, the kernel serves only as a training device: the learned embedding decouples context geometry from the solver, acting as a fast, drop-in representation for scalable prescriptors.</p><p>Across four newsvendor and resource-allocation benchmarks against PCA, LASSO, prediction-trained embeddings, spectral-mixture kernels, and SOF, we show three key results. First, our embeddings effectively screen high-dimensional nuisance features and achieve lower prescriptive regret than matched prediction-trained embeddings even when conditional-mean MSE is higher, capturing variance and boundary directions invisible to point-prediction losses. Second, the learned geometry adapts to the cost function: holding the data distribution fixed while raising the newsvendor service level from 0.50 to 0.99 shifts metric weight on the variance-driving coordinate from 0.3% to 60.9%, cutting tail regret by 37%. Third, plugging the learned embedding directly into SOF without joint retraining cuts forest regret by over 4x (from 1.304 to 0.303) on rotated heteroscedastic tasks, pairing decision-aligned geometry with scalable tree-based inference.</p><p class="auth" style="color:var(--muted)">Joint work: Kaiwen Li (USC), Woojin Chae (USC), Soochan Kim (USC)</p></details>
+        </div>
+      </div>
+      <div class="talk">
+        <div class="avatar" aria-hidden="true">MH</div>
+        <div>
+          <div class="when">Talks II · 12:40 pm</div>
+          <h3>Differentiating Through Dual Prices: End-to-End Policy Learning Under Capacity Constraints</h3>
+          <div class="who">Mohammadsaeed Haghi<span>3rd-year PhD, Industrial &amp; Systems Engineering, USC</span></div>
+          <details><summary>Abstract</summary><p>Many social services assign scarce resources, such as housing assistance or hospital interventions, to people who arrive one at a time. Each arrival must receive a decision immediately, and the long-run usage of every resource must stay within its capacity. We study how to learn such a policy from logged observational data. Recent work (Tang et al., 2024) proposes a decision-blind pipeline that fits one outcome model per treatment by regression, prices each capacitated resource from those models, and assigns each arrival the treatment with the largest predicted outcome minus price. We instead train the outcome models end-to-end, differentiating an off-policy estimate of the deployed policy&#x27;s value through the dual prices themselves. We study two formulations: an exact nonconvex one, and a convex relaxation whose optimum always satisfies the capacity constraints in expectation and whose suboptimality can be explicitly bounded. Every method is evaluated in a queueing simulation to capture the online decision structure. Across six datasets, our two end-to-end variants lead the delay-adjusted policy value wherever capacity is scarce, once a waiting period carries even a small cost. In particular, decision-blind regression predicts ground truth more accurately, but when resource capacities are stringent these baselines frequently violate them and incur much longer queueing delays. Thus, end-to-end training is best suited to settings where resources are genuinely scarce and feasibility matters.</p><p class="auth" style="color:var(--muted)">Joint work: Mohammadsaeed Haghi (USC), Mahdi Salmani (USC), Nima Kelidari (USC), Vishal Gupta (USC), Phebe Vayanos (USC)</p></details>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
