@@ -252,7 +252,7 @@
       <tr class="hl"><td class="t">10:40 – 11:20</td><td class="e">Poster session 1<small><a href="posters-1.html">See the posters →</a></small></td></tr>
       <tr class="brk"><td class="t">11:20 – 11:40</td><td class="e">Snack break</td></tr>
       <tr class="hl"><td class="t">11:40 – 12:20</td><td class="e">Poster session 2<small><a href="posters-2.html">See the posters →</a></small></td></tr>
-      <tr class="hl"><td class="t">12:20 – 1:00</td><td class="e">Student research talks II<small><a href="#talks">Kaiwen Li · Mohammadsaeed Haghi</a></small></td></tr>
+      <tr class="hl"><td class="t">12:20 – 1:00</td><td class="e">Student research talks II<small><a href="#talks">Kaiwen Li, Woojin Chae &amp; Soochan Kim · Mohammadsaeed Haghi</a></small></td></tr>
       <tr><td class="t">1:00 – 1:15</td><td class="e">Poster awards &amp; discussion</td></tr>
       <tr class="brk"><td class="t">1:15 – 2:00</td><td class="e">Lunch</td></tr>
       <tr class="hl"><td class="t">2:00 – 3:20</td><td class="e">Panel discussion</td></tr>
@@ -263,7 +263,7 @@
 <section id="talks">
   <div class="wrap">
     <h2>Student research talks</h2>
-    <p class="kicker">Four students present their research in two talk sessions of two 20-minute talks each.</p>
+    <p class="kicker">Four 20-minute student research talks, in two sessions of two talks each.</p>
     <div class="talks">
       <div class="talk">
         <img class="avatar" src="img/speakers/feinberg.jpg" alt="Brooke Feinberg">
@@ -288,8 +288,8 @@
         <div>
           <div class="when">Talks II · 12:20 pm</div>
           <h3>Learning Decision-Focused Embeddings for Contextual Stochastic Optimization</h3>
-          <div class="who">Kaiwen Li<span>2nd-year PhD, Data Sciences and Operations, USC</span></div>
-          <details><summary>Abstract</summary><p>Local prescriptors for contextual stochastic optimization, such as kernel-weighted sample average approximation (SAA), k-NN, and Stochastic Optimization Forests (SOF), rely on context similarity to weight historical outcomes. Yet raw feature distances are blind to downstream costs, kernel SAA scales poorly at inference, and axis-aligned tree splits struggle with rotated or heteroscedastic decision surfaces. We learn low-dimensional, decision-focused context embeddings (Mahalanobis metrics and residual neural networks) by minimizing the leave-one-out decision loss of kernel-weighted SAA. Crucially, the kernel serves only as a training device: the learned embedding decouples context geometry from the solver, acting as a fast, drop-in representation for scalable prescriptors.</p><p>Across four newsvendor and resource-allocation benchmarks against PCA, LASSO, prediction-trained embeddings, spectral-mixture kernels, and SOF, we show three key results. First, our embeddings effectively screen high-dimensional nuisance features and achieve lower prescriptive regret than matched prediction-trained embeddings even when conditional-mean MSE is higher, capturing variance and boundary directions invisible to point-prediction losses. Second, the learned geometry adapts to the cost function: holding the data distribution fixed while raising the newsvendor service level from 0.50 to 0.99 shifts metric weight on the variance-driving coordinate from 0.3% to 60.9%, cutting tail regret by 37%. Third, plugging the learned embedding directly into SOF without joint retraining cuts forest regret by over 4x (from 1.304 to 0.303) on rotated heteroscedastic tasks, pairing decision-aligned geometry with scalable tree-based inference.</p><p class="auth" style="color:var(--muted)">Joint work: Kaiwen Li (USC), Woojin Chae (USC), Soochan Kim (USC)</p></details>
+          <div class="who">Kaiwen Li, Woojin Chae &amp; Soochan Kim<span>PhD students in Data Sciences and Operations (Li, Chae) and Industrial &amp; Systems Engineering (Kim), USC</span></div>
+          <details><summary>Abstract</summary><p>Local prescriptors for contextual stochastic optimization, such as kernel-weighted sample average approximation (SAA), k-NN, and Stochastic Optimization Forests (SOF), rely on context similarity to weight historical outcomes. Yet raw feature distances are blind to downstream costs, kernel SAA scales poorly at inference, and axis-aligned tree splits struggle with rotated or heteroscedastic decision surfaces. We learn low-dimensional, decision-focused context embeddings (Mahalanobis metrics and residual neural networks) by minimizing the leave-one-out decision loss of kernel-weighted SAA. Crucially, the kernel serves only as a training device: the learned embedding decouples context geometry from the solver, acting as a fast, drop-in representation for scalable prescriptors.</p><p>Across four newsvendor and resource-allocation benchmarks against PCA, LASSO, prediction-trained embeddings, spectral-mixture kernels, and SOF, we show three key results. First, our embeddings effectively screen high-dimensional nuisance features and achieve lower prescriptive regret than matched prediction-trained embeddings even when conditional-mean MSE is higher, capturing variance and boundary directions invisible to point-prediction losses. Second, the learned geometry adapts to the cost function: holding the data distribution fixed while raising the newsvendor service level from 0.50 to 0.99 shifts metric weight on the variance-driving coordinate from 0.3% to 60.9%, cutting tail regret by 37%. Third, plugging the learned embedding directly into SOF without joint retraining cuts forest regret by over 4x (from 1.304 to 0.303) on rotated heteroscedastic tasks, pairing decision-aligned geometry with scalable tree-based inference.</p></details>
         </div>
       </div>
       <div class="talk">
